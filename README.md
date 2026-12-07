@@ -1,36 +1,30 @@
 <div align="center">
 
 # Hi there, I'm Musaffa 👋
-### 🎓 3rd-Year CSE Student @ IUBAT | 💻 Backend & Database Developer
 
-[![GitHub](https://shields.io)](https://github.com)
-[![Email](https://shields.io)](mailto:musaffa2002@gmail.com)
+**🎓 3rd-Year CSE Student @ IUBAT** &nbsp;|&nbsp; **💻 Backend & Database Developer**
+
+`Python` • `FastAPI` • `PostgreSQL` • `REST APIs` • `JWT & RBAC`
 
 </div>
 
 ---
 
 ### 👩‍💻 About Me
-- 🔭 Currently developing the **Backend & Database Architecture** for **Aura Fragrance World** (CSE 3391: Web Engineering).
+- 🔭 Currently developing the **Backend & Database Architecture** for **Aura Fragrance World** *(CSE 3391: Web Engineering)*.
 - 🌱 Building scalable **RESTful APIs**, secure **JWT Authentication**, and **Role-Based Access Control (RBAC)** systems.
-- 🤝 Collaborating in Agile workflows using **Git/GitHub** branching and **Jira** sprint boards.
+- 🤝 Collaborating in Agile workflows using **Git/GitHub branching** and **Jira sprint boards**.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Backend & Frameworks** | `Python` &nbsp; `FastAPI` &nbsp; `RESTful API` &nbsp; `Pydantic` &nbsp; `JWT Auth` |
+| **Databases & ORM** | `PostgreSQL` &nbsp; `MySQL` &nbsp; `SQLite` &nbsp; `SQLAlchemy ORM` |
+| **Programming Languages** | `Python` &nbsp; `C#` &nbsp; `C / C++` &nbsp; `SQL` &nbsp; `HTML5 & CSS3` |
+| **DevOps & Workflow** | `Git` &nbsp; `GitHub` &nbsp; `Jira` &nbsp; `Swagger UI` &nbsp; `Postman` |
 
 ---
 
@@ -38,14 +32,14 @@
 
 | Project | Role | Key Technologies & Features |
 | :--- | :--- | :--- |
-| **🌸 [Aura Fragrance World](https://github.com)** | Backend & Database Developer | Full-stack e-commerce platform with JWT Auth, RBAC, and Category/Brand/Gender filtering APIs. |
-| **🔐 [WebE Backend Auth & Catalog API](https://github.com)** | Sole Developer | Standalone FastAPI microservice featuring bcrypt hashing, SQLAlchemy ORM, and Swagger UI docs. |
+| **🌸 Aura Fragrance World** | Backend & Database Developer | Full-stack e-commerce platform with JWT Auth, RBAC, and Category/Brand/Gender filtering APIs. |
+| **🔐 WebE Backend Auth & Catalog API** | Sole Developer | Standalone FastAPI microservice featuring bcrypt hashing, SQLAlchemy ORM, and Swagger UI docs. |
 
 ---
 
-### 📊 GitHub Analytics
-
 <div align="center">
-  <img height="165em" src="https://vercel.app" />
-  <img height="165em" src="https://vercel.app" />
+
+### 📫 Connect With Me
+📧 **Email:** `musaffa2002@gmail.com` &nbsp;|&nbsp; 🐙 **GitHub:** `@MUSAFFA24103069`
+
 </div>
