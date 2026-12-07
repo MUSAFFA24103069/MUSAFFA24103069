@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi there, I'm Musaffa 👋
 
-<!--
-**MUSAFFA24103069/MUSAFFA24103069** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **3rd-Year Computer Science & Engineering (CSE) Student** at **IUBAT**  
+💻 **Backend & Database Developer** | **Full-Stack Web Engineering Enthusiast**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+- **Backend & APIs:** `Python` • `FastAPI` • `RESTful APIs` • `JWT & RBAC`
+- **Databases & ORM:** `PostgreSQL` • `MySQL` • `SQLite` • `SQLAlchemy`
+- **Languages & Core:** `Python` • `C#` • `C/C++` • `SQL` • `HTML/CSS`
+- **Tools & Workflow:** `Git` • `GitHub` • `Jira` • `Swagger UI` • `Postman`
+
+---
+
+### 🚀 Featured Web Engineering Projects
+- **🌸 [Aura Fragrance World](https://github.com):** Decoupled full-stack e-commerce platform built with Next.js, FastAPI, and PostgreSQL *(Role: Backend & Database Developer)*.
+- **🔐 [WebE Backend Auth & Catalog API](https://github.com):** RESTful API featuring JWT authentication, Role-Based Access Control (RBAC), and dynamic product filtering.
+
