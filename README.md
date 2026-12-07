@@ -1,19 +1,51 @@
-### Hi there, I'm Musaffa 👋
+<div align="center">
 
-🎓 **3rd-Year Computer Science & Engineering (CSE) Student** at **IUBAT**  
-💻 **Backend & Database Developer** | **Full-Stack Web Engineering Enthusiast**
+# Hi there, I'm Musaffa 👋
+### 🎓 3rd-Year CSE Student @ IUBAT | 💻 Backend & Database Developer
+
+[![GitHub](https://shields.io)](https://github.com)
+[![Email](https://shields.io)](mailto:musaffa2002@gmail.com)
+
+</div>
+
+---
+
+### 👩‍💻 About Me
+- 🔭 Currently developing the **Backend & Database Architecture** for **Aura Fragrance World** (CSE 3391: Web Engineering).
+- 🌱 Building scalable **RESTful APIs**, secure **JWT Authentication**, and **Role-Based Access Control (RBAC)** systems.
+- 🤝 Collaborating in Agile workflows using **Git/GitHub** branching and **Jira** sprint boards.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
-- **Backend & APIs:** `Python` • `FastAPI` • `RESTful APIs` • `JWT & RBAC`
-- **Databases & ORM:** `PostgreSQL` • `MySQL` • `SQLite` • `SQLAlchemy`
-- **Languages & Core:** `Python` • `C#` • `C/C++` • `SQL` • `HTML/CSS`
-- **Tools & Workflow:** `Git` • `GitHub` • `Jira` • `Swagger UI` • `Postman`
+
+<p align="left">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
 
 ---
 
 ### 🚀 Featured Web Engineering Projects
-- **🌸 [Aura Fragrance World](https://github.com):** Decoupled full-stack e-commerce platform built with Next.js, FastAPI, and PostgreSQL *(Role: Backend & Database Developer)*.
-- **🔐 [WebE Backend Auth & Catalog API](https://github.com):** RESTful API featuring JWT authentication, Role-Based Access Control (RBAC), and dynamic product filtering.
 
+| Project | Role | Key Technologies & Features |
+| :--- | :--- | :--- |
+| **🌸 [Aura Fragrance World](https://github.com)** | Backend & Database Developer | Full-stack e-commerce platform with JWT Auth, RBAC, and Category/Brand/Gender filtering APIs. |
+| **🔐 [WebE Backend Auth & Catalog API](https://github.com)** | Sole Developer | Standalone FastAPI microservice featuring bcrypt hashing, SQLAlchemy ORM, and Swagger UI docs. |
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="165em" src="https://vercel.app" />
+  <img height="165em" src="https://vercel.app" />
+</div>
